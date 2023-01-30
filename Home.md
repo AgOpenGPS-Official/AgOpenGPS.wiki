@@ -8,10 +8,6 @@ Some links here that can be useful for your project.
 
 [Download the Software](https://github.com/farmerbriantee/AgOpenGPS/releases)
 
-[Download the PCB Gerbers](https://github.com/farmerbriantee/AgOpenGPS_Boards/tree/master/Support/TeensyModules/Board)
-
 [AgOpenGPS Discourse Forum](https://agopengps.discourse.group)
 
 [Telegram AgOpenGPS International Group](https://t.me/agopengpsinternational)
-
-[JLPCB, to create your own PCB](https://jlcpcb.com)
