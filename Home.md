@@ -1,5 +1,5 @@
-# Welcome to the Main AgOpenGPS wiki! 
-There are 2 main places for AgOpenGPS - Program Software and Hardware:
+# Welcome to AgOpenGPS 
+There are 2 main places for AgOpenGPS - Program Software and Hardware with Firmware:
 
 ## Software: 
 
