@@ -3,13 +3,15 @@ There are 2 main places for AgOpenGPS - Program Software and Hardware:
 
 ## Software: 
 
+[The Main Repository](https://github.com/farmerbriantee/AgOpenGPS)
+
 [Download the Software](https://github.com/farmerbriantee/AgOpenGPS/releases)
 
 ## Hardware:
 
-[Looking for information on how to build a board?](https://github.com/farmerbriantee/AgOpenGPS_Boards/wiki)
+[The Main Hardware and Firmware Repository](https://github.com/farmerbriantee/AgOpenGPS_Boards)
 
-[Download the Software](https://github.com/farmerbriantee/AgOpenGPS/releases)
+[Detailed Wiki and Information on Hardware and Firmware](https://github.com/farmerbriantee/AgOpenGPS_Boards/wiki)
 
 ## Discussion and Help:
 
