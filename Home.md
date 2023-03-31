@@ -18,3 +18,5 @@ There are 2 main places for AgOpenGPS - Program Software and Hardware with Firmw
 [AgOpenGPS Discourse Forum](https://agopengps.discourse.group)
 
 [Telegram AgOpenGPS International Group](https://t.me/agopengpsinternational)
+
+## [Frequently asked questions / problems & solutions](FAQ)
