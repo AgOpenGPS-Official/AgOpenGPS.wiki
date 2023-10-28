@@ -7,6 +7,8 @@ There are 2 main places for AgOpenGPS - Program Software and Hardware with Firmw
 
 [Download the Software](https://github.com/farmerbriantee/AgOpenGPS/releases)
 
+[How to install and run AgOpenGPS](https://www.youtube.com/watch?v=bVo6HwYIdP4)
+
 ## Hardware:
 
 [The Main Hardware and Firmware Repository](https://github.com/farmerbriantee/AgOpenGPS_Boards)
