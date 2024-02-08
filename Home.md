@@ -9,11 +9,13 @@ There are 2 main places for AgOpenGPS - Program Software and Hardware with Firmw
 
 [How to install and run AgOpenGPS](https://www.youtube.com/watch?v=bVo6HwYIdP4)
 
+[Rate Control by David Cox](https://github.com/AgHardware/Rate_Control)
+
 ## Hardware:
 
-[The Main Hardware and Firmware Repository](https://github.com/farmerbriantee/AgOpenGPS_Boards)
+[The Main Hardware and Firmware Repository](https://github.com/AgHardware/Boards)
 
-[Detailed Wiki and Information on Hardware and Firmware](https://github.com/farmerbriantee/AgOpenGPS_Boards/wiki)
+[Detailed Wiki and Information on Hardware and Firmware](https://github.com/AgHardware/Boards/wiki)
 
 ## Discussion and Help:
 
