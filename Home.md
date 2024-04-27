@@ -11,6 +11,10 @@ There are 2 main places for AgOpenGPS - Program Software and Hardware with Firmw
 
 [Rate Control by David Cox](https://github.com/AgHardware/Rate_Control)
 
+AOG Video Training
+
+[AOG Downloadable video training](https://www.mediafire.com/folder/wwcvo7zhdogh1/Videos)
+
 ## Hardware:
 
 [The Main Hardware and Firmware Repository](https://github.com/AgHardware/Boards)
