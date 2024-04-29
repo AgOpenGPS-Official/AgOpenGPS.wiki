@@ -15,7 +15,7 @@ There are 2 main places for AgOpenGPS - Program Software and Hardware with Firmw
 
 [AOG Downloadable video training](https://www.mediafire.com/folder/wwcvo7zhdogh1/Videos)
 
-[Change Log](Change Log)
+[Change Log](ChangeLog)
 
 ## Hardware:
 
