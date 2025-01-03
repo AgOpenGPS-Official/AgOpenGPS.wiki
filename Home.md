@@ -3,9 +3,9 @@ There are 2 main places for AgOpenGPS - Program Software and Hardware with Firmw
 
 ## Software: 
 
-[The Main Repository](https://github.com/farmerbriantee/AgOpenGPS)
+[The Main Repository](https://github.com/agopengps-official/AgOpenGPS)
 
-[Download the Software](https://github.com/farmerbriantee/AgOpenGPS/releases)
+[Download the Software](https://github.com/agopengps-official/AgOpenGPS/releases)
 
 [How to install and run AgOpenGPS](https://www.youtube.com/watch?v=bVo6HwYIdP4)
 
