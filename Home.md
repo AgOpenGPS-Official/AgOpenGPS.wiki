@@ -1,4 +1,4 @@
-# Welcome to AgOpenGPS 
+# Welcome to AgOpenGPS (This wiki is written for software version 5.7)
 There are 2 main places for AgOpenGPS - Program Software and Hardware with Firmware:
 
 ## Software: 
