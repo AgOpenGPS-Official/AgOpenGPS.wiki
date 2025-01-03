@@ -19,7 +19,7 @@ There are 2 main places for AgOpenGPS - Program Software and Hardware with Firmw
 
 ## Hardware:
 
-[The Main Hardware and Firmware Repository](https://github.com/AgHardware/Boards)
+[The Main Hardware and Firmware Repository](https://github.com/agopengps-official/Boards)
 
 [Detailed Wiki and Information on Hardware and Firmware](https://github.com/AgHardware/Boards/wiki)
 
